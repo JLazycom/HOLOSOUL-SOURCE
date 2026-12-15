@@ -1,0 +1,24 @@
+$path = "$env:USERPROFILE\Downloads\HOLOSOUL-ROOM-ENGINE.ps1"
+
+# Создаём резервную копию
+Copy-Item $path "$path.bak" -Force
+
+# Читаем исходный UTF-8
+$content = [System.IO.File]::ReadAllText(
+    $path,
+    [System.Text.Encoding]::UTF8
+)
+
+# Сохраняем UTF-8 с BOM для Windows PowerShell 5.1
+$encoding = New-Object System.Text.UTF8Encoding($true)
+
+[System.IO.File]::WriteAllText(
+    $path,
+    $content,
+    $encoding
+)
+
+Write-Host "ENCODING FIXED" -ForegroundColor Green
+
+# Повторный запуск
+powershell -NoProfile -ExecutionPolicy Bypass -File $path

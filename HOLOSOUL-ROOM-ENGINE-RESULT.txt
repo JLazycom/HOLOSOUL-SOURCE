@@ -1,0 +1,10 @@
+HOLOSOUL ROOM ENGINE INSTALL
+Date: 2026-12-15 11:42:31
+Backup: C:\Users\user\Downloads\HOLOSOUL-MVP (2)\holosoul-mvp\BACKUP-ROOM-ENGINE-20261215-114231
+Main hook found: True
+Root group passed: True
+AI action parser expanded: True
+Motion engine: virtual room bounds X=-1.35..1.35, Z=-0.75..0.75; smooth approach/retreat/wander; gait only while moving; idle leg reset; talk gestures; blink; turn/look/think/listen/greet states.
+Note: this is a procedural animation/controller layer. For cinematic natural walking, retargeted mocap clips are still a later upgrade.
+Build exit code: 0
+BUILD: OK
